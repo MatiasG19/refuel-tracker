@@ -5,7 +5,7 @@
   "author": "MatiasG19",
   "private": true,
   "dependencies": {
-    "@capacitor/android": "^8.6.3",
+    "@capacitor/android": "^9.2.1",
     "@capacitor/app": "^8.1.2",
     "@capacitor/core": "^8.6.3",
     "@capacitor/device": "^8.0.0",
